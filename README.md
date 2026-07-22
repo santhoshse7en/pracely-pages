@@ -25,10 +25,11 @@ git push -u origin main
 ```
 
 3. Repo → **Settings** → **Pages**
-   - Source: **Deploy from a branch**
-   - Branch: `main` / root (`/`)
-4. Wait ~1–2 minutes, then open the Privacy URL (must return HTTP 200).
-5. Paste the Privacy URL into Google Play Console → App content → Privacy policy.
+   - Source: **GitHub Actions** (not “Deploy from a branch”)
+4. The **Deploy GitHub Pages** workflow runs on every push to `main`
+   (also available under Actions → Run workflow).
+5. Wait for the green check, then open the Privacy URL (must return HTTP 200).
+6. Paste the Privacy URL into Google Play Console → App content → Privacy policy.
 
 ## Layout
 
