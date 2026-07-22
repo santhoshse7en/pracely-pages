@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santhoshse7en.github.io/pracely-pages/sitemap.xml
