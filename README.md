@@ -1,66 +1,83 @@
-# pracely-pages
+<div align="center">
 
-Static site for **Pracely** legal pages — published with GitHub Pages.
+<a href="https://santhoshse7en.github.io/pracely-pages/"><img src="assets/pracely_og_image.png" width="600" alt="Pracely logo" /></a>
 
-## Live URLs (after you enable Pages)
+# Pracely Pages
 
-If this repo is named `pracely-pages` under `santhoshse7en`:
+**The website for Pracely, a local-first delivery tracker for India.**<br />
+No account. No ads. Your shipment history stays on your phone.
 
-| Page | URL |
-|------|-----|
-| Home | https://santhoshse7en.github.io/pracely-pages/ |
-| Privacy | https://santhoshse7en.github.io/pracely-pages/privacy/ |
-| Licenses | https://santhoshse7en.github.io/pracely-pages/licenses/ |
-| GitHub | https://github.com/santhoshse7en |
+[![Deploy GitHub Pages](https://github.com/santhoshse7en/pracely-pages/actions/workflows/pages.yml/badge.svg)](https://github.com/santhoshse7en/pracely-pages/actions/workflows/pages.yml)
 
-## Publish
+[Website](https://santhoshse7en.github.io/pracely-pages/) ·
+[Google Play](https://play.google.com/store/apps/details?id=com.pracely.android) ·
+[Privacy policy](https://santhoshse7en.github.io/pracely-pages/privacy/) ·
+[Licenses](https://santhoshse7en.github.io/pracely-pages/licenses/)
 
-1. Create a new public GitHub repo (e.g. `pracely-pages`).
-2. Push this folder:
+</div>
 
-```bash
-git remote add origin https://github.com/santhoshse7en/pracely-pages.git
-git branch -M main
-git push -u origin main
-```
+## About
 
-3. Repo → **Settings** → **Pages**
-   - Source: **GitHub Actions** (not “Deploy from a branch”)
-4. The **Deploy GitHub Pages** workflow runs on every push to `main`
-   (also available under Actions → Run workflow).
-5. Wait for the green check, then open the Privacy URL (must return HTTP 200).
-6. Paste the Privacy URL into Google Play Console → App content → Privacy policy.
+Pracely is an independent Android app that tracks packages from Indian couriers in one place.
+This repo holds its public site: the home page, privacy policy, and open-source notices.
+The app's source code isn't here.
 
-## Layout
+I'm [Santhosh](https://github.com/santhoshse7en), an indie developer and vibe coder. I build with AI
+and keep the result small: plain HTML and one stylesheet, with no JavaScript, framework, or build step.
 
-```text
-index.html                 Home (full lockup logo)
-privacy/index.html         Privacy policy
-licenses/index.html        Open-source licenses
-404.html                   Custom not-found page
-assets/site.css                  Shared styles for every page (light + dark)
-assets/logo.webp                 440x440 homepage logo
-assets/symbol.webp               144x131 icon in the page header
-assets/pracely_logo_light.png    Full lockup, original (source for logo.webp)
-assets/pracely_symbol.png        Mark-only icon, original (source for symbol.webp)
-assets/apple-touch-icon.png      180x180 square icon for iOS home screen
-assets/pracely_og_image.png      1200x630 social share preview image
-favicon.png                      Small square browser tab icon
-robots.txt
-sitemap.xml
-.nojekyll
-```
+## Run locally
 
-Links are relative, except in `404.html`: GitHub Pages serves that file at any missing URL,
-so its paths start with `/pracely-pages/`. If the site moves, update those along with the
-absolute URLs in `robots.txt`, `sitemap.xml` and each page's canonical and social tags.
-
-## Preview locally
-
-Serve the parent folder so the paths match the live site:
+You need Git and Python 3.
 
 ```bash
+git clone https://github.com/santhoshse7en/pracely-pages.git
+cd pracely-pages
 python3 -m http.server 8000 --directory ..
 ```
 
-Then open http://localhost:8000/pracely-pages/.
+Open <http://localhost:8000/pracely-pages/>. Serving the parent folder makes the paths match the live
+site, so keep the folder name `pracely-pages`.
+
+## Project structure
+
+```text
+index.html             Home page
+privacy/index.html     Privacy policy
+licenses/index.html    Open-source notices
+404.html               Not-found page
+assets/site.css        Shared styles, light and dark
+assets/                Logos, icons, and social preview image
+.github/workflows/     GitHub Pages deployment
+```
+
+`logo.webp` and `symbol.webp` are the optimized images the pages use. Their originals are
+`pracely_logo_light.png` and `pracely_symbol.png`.
+
+## Deployment
+
+Every push to `main` deploys through [GitHub Actions](.github/workflows/pages.yml). You can also run the
+workflow by hand from the Actions tab. In a fork, first set **Settings → Pages → Source** to
+**GitHub Actions**.
+
+Before you change things:
+
+- **Adding a page or top-level file?** Add it to the workflow's "Prepare site" step, or it won't be
+  published. List new pages in `sitemap.xml` too.
+- **Editing the privacy policy?** Update its effective date for any material change.
+- **Moving the site?** Update the `/pracely-pages/` paths in `404.html`, the URLs in `robots.txt` and
+  `sitemap.xml`, and each page's canonical and social tags. Then update the privacy policy URL in
+  Google Play Console.
+
+## Feedback
+
+Found a typo or a broken link? [Open an issue](https://github.com/santhoshse7en/pracely-pages/issues).
+For app support or privacy questions, use the contact in the
+[privacy policy](https://santhoshse7en.github.io/pracely-pages/privacy/#contact).
+
+---
+
+<div align="center">
+
+© 2026 Pracely · Independent software
+
+</div>
