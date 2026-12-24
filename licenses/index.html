@@ -3,93 +3,67 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Open Source Licenses — Pracely</title>
+  <title>Open-source licenses — Pracely</title>
   <meta name="description" content="Third-party open-source software notices for the Pracely Android app." />
+  <link rel="canonical" href="https://santhoshse7en.github.io/pracely-pages/licenses/" />
+  <meta name="theme-color" content="#e8f3ec" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#14232a" media="(prefers-color-scheme: dark)" />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Pracely" />
-  <meta property="og:title" content="Open Source Licenses — Pracely" />
+  <meta property="og:title" content="Open-source licenses — Pracely" />
   <meta property="og:description" content="Third-party open-source software notices for the Pracely Android app." />
   <meta property="og:url" content="https://santhoshse7en.github.io/pracely-pages/licenses/" />
   <meta property="og:image" content="https://santhoshse7en.github.io/pracely-pages/assets/pracely_og_image.png" />
+  <meta property="og:image:alt" content="Pracely logo" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Open Source Licenses — Pracely" />
+  <meta name="twitter:title" content="Open-source licenses — Pracely" />
   <meta name="twitter:description" content="Third-party open-source software notices for the Pracely Android app." />
   <meta name="twitter:image" content="https://santhoshse7en.github.io/pracely-pages/assets/pracely_og_image.png" />
-  <style>
-    :root {
-      --ink: #1a234e;
-      --muted: #4a5c6a;
-      --accent: #2aa89a;
-    }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px 64px;
-      line-height: 1.55;
-      color: var(--ink);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.9rem;
-      margin-bottom: 1.25rem;
-    }
-    .nav img {
-      width: 36px;
-      height: auto;
-      display: block;
-    }
-    .nav a { color: var(--accent); text-decoration: none; }
-    .nav a:hover { text-decoration: underline; }
-    h1 { font-size: 1.75rem; }
-    h2 { font-size: 1.1rem; margin-top: 1.75rem; color: var(--accent); }
-    a { color: var(--accent); }
-    .muted { color: var(--muted); }
-  </style>
+  <link rel="stylesheet" href="../assets/site.css" />
 </head>
 <body>
-  <p class="nav">
-    <a href="../" aria-label="Pracely home">
-      <img src="../assets/pracely_symbol.png" width="36" height="33" alt="" />
-    </a>
-    <a href="../">Pracely</a>
-  </p>
-  <h1>Open source licenses</h1>
-  <p class="muted">Pracely includes the following third-party software. Full license texts are available from each project.</p>
+  <main>
+    <p class="nav">
+      <a href="../"><img src="../assets/symbol.webp" width="36" height="33" alt="" />Pracely</a>
+    </p>
+    <h1>Open-source licenses</h1>
+    <p>Pracely includes the following third-party software. Each entry links to the project and its license text.</p>
 
-  <h2>AndroidX / Jetpack</h2>
-  <p>Apache License 2.0 — including Core, AppCompat, Activity, Lifecycle, Navigation, Paging, Room, WorkManager, Compose, and related libraries.</p>
+    <h2><a href="https://developer.android.com/jetpack/androidx">AndroidX / Jetpack</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — Google. Core, AppCompat, Activity, Browser, DataStore, Lifecycle, Navigation, Paging, Room, WorkManager, Compose, Material 3 and related libraries.</p>
 
-  <h2>Material Components / Material 3</h2>
-  <p>Apache License 2.0</p>
+    <h2><a href="https://github.com/google/dagger">Dagger / Hilt</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — Google.</p>
 
-  <h2>Dagger / Hilt</h2>
-  <p>Apache License 2.0 — Google</p>
+    <h2><a href="https://github.com/JetBrains/kotlin">Kotlin, Coroutines and Serialization</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — JetBrains.</p>
 
-  <h2>OkHttp / Retrofit / Kotlin Serialization</h2>
-  <p>Apache License 2.0</p>
+    <h2><a href="https://github.com/square/okhttp">OkHttp</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — Square.</p>
 
-  <h2>MapLibre</h2>
-  <p>BSD-2-Clause — MapLibre GL Native / Android SDK</p>
+    <h2><a href="https://github.com/coil-kt/coil">Coil</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — Coil contributors.</p>
 
-  <h2>Coil</h2>
-  <p>Apache License 2.0</p>
+    <h2><a href="https://github.com/JakeWharton/timber">Timber</a></h2>
+    <p><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a> — Jake Wharton.</p>
 
-  <h2>Timber</h2>
-  <p>Apache License 2.0 — Jake Wharton</p>
+    <h2><a href="https://github.com/maplibre/maplibre-native">MapLibre Native</a></h2>
+    <p><a href="https://github.com/maplibre/maplibre-native/blob/main/LICENSE.md">BSD 2-Clause License</a> — MapLibre contributors.</p>
 
-  <h2>Kotlin</h2>
-  <p>Apache License 2.0 — JetBrains</p>
+    <h2>Map data</h2>
+    <p>Maps use <a href="https://openfreemap.org/">OpenFreeMap</a> tiles, built on
+      <a href="https://openmaptiles.org/">OpenMapTiles</a>. Map data
+      © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
 
-  <p class="muted">Questions:
-    <a href="https://github.com/santhoshse7en">github.com/santhoshse7en</a>
-  </p>
-  <p class="muted"><a href="../privacy/">Privacy policy</a></p>
+    <footer>
+      © 2026 Pracely ·
+      <a href="https://github.com/santhoshse7en">GitHub</a> ·
+      <a href="../privacy/">Privacy policy</a>
+    </footer>
+  </main>
 </body>
 </html>

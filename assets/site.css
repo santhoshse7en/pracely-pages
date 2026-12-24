@@ -1,0 +1,121 @@
+/* Shared by every page. --accent is decorative; --link is the readable text shade. */
+:root {
+  color-scheme: light dark;
+  --ink: #1a234e;
+  --muted: #4a5c6a;
+  --bg: #f4f7f5;
+  --bg-top: #e8f3ec;
+  --card: #ffffff;
+  --accent: #2aa89a;
+  --link: #12716a;
+  --line: #d5e0da;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e8ecf8;
+    --muted: #aab8c2;
+    --bg: #10151f;
+    --bg-top: #14232a;
+    --card: #182030;
+    --accent: #2aa89a;
+    --link: #5fd0c3;
+    --line: #2b3748;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--bg-top) 0, var(--bg) 220px) no-repeat var(--bg);
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+main.narrow { max-width: 560px; padding: 56px 24px 64px; text-align: center; }
+
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+h1 { margin: 0 0 12px; font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; }
+.narrow h1 { font-size: 1.65rem; }
+h2 { margin: 2rem 0 0.5rem; font-size: 1.2rem; line-height: 1.35; scroll-margin-top: 16px; }
+p, li { color: var(--muted); }
+p { margin: 0 0 1rem; }
+p strong { color: var(--ink); }
+ul, ol { margin: 0 0 1rem; padding-left: 1.3rem; }
+
+/* Brand link back to the home page */
+.nav { margin: 0 0 1.5rem; }
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav a:hover { text-decoration: underline; }
+.nav img { display: block; width: 36px; height: auto; }
+@media (prefers-color-scheme: dark) {
+  .nav img { padding: 4px; border-radius: 9px; background: #ffffff; }
+}
+
+.logo {
+  display: block;
+  width: min(220px, 58vw);
+  height: auto;
+  margin: 0 auto 28px;
+  border-radius: 28px;
+  box-shadow: 0 12px 40px rgba(26, 35, 78, 0.08);
+}
+.lede { margin-bottom: 32px; font-size: 1.05rem; }
+
+.card {
+  margin: 1.25rem 0;
+  padding: 18px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.card > :last-child { margin-bottom: 0; }
+
+.links { display: grid; gap: 12px; text-align: left; }
+a.card {
+  display: block;
+  margin: 0;
+  color: var(--muted);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+a.card:hover { border-color: var(--accent); box-shadow: 0 8px 24px rgba(42, 168, 154, 0.12); }
+a.card strong { display: block; margin-bottom: 4px; color: var(--ink); }
+a.card span { font-size: 0.95rem; }
+a.card.action { display: inline-block; padding: 14px 22px; color: var(--ink); font-weight: 600; }
+
+.contents summary { min-height: 24px; color: var(--ink); font-weight: 600; cursor: pointer; }
+.contents ol { margin: 0.5rem 0 0; }
+.contents a { display: inline-block; padding: 4px 0; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+footer a { display: inline-block; padding: 4px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  a.card { transition: none; }
+}
+@media print {
+  body { background: none; }
+  .nav, .contents { display: none; }
+}

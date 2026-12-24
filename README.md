@@ -38,8 +38,11 @@ index.html                 Home (full lockup logo)
 privacy/index.html         Privacy policy
 licenses/index.html        Open-source licenses
 404.html                   Custom not-found page
-assets/pracely_logo_light.png    Full lockup, used on the homepage hero
-assets/pracely_symbol.png        Mark-only icon, used in page nav bars
+assets/site.css                  Shared styles for every page (light + dark)
+assets/logo.webp                 440x440 homepage logo
+assets/symbol.webp               144x131 icon in the page header
+assets/pracely_logo_light.png    Full lockup, original (source for logo.webp)
+assets/pracely_symbol.png        Mark-only icon, original (source for symbol.webp)
 assets/apple-touch-icon.png      180x180 square icon for iOS home screen
 assets/pracely_og_image.png      1200x630 social share preview image
 favicon.png                      Small square browser tab icon
@@ -48,4 +51,16 @@ sitemap.xml
 .nojekyll
 ```
 
-Links are relative so the same files work on a project site or a user site (`santhoshse7en.github.io`).
+Links are relative, except in `404.html`: GitHub Pages serves that file at any missing URL,
+so its paths start with `/pracely-pages/`. If the site moves, update those along with the
+absolute URLs in `robots.txt`, `sitemap.xml` and each page's canonical and social tags.
+
+## Preview locally
+
+Serve the parent folder so the paths match the live site:
+
+```bash
+python3 -m http.server 8000 --directory ..
+```
+
+Then open http://localhost:8000/pracely-pages/.
