@@ -80,8 +80,14 @@
       <li>Courier routing information</li>
       <li>Standard network metadata (IP address, coarse user-agent) as part of normal internet traffic</li>
     </ul>
-    <p>Lookups go to the courier (or, for some couriers in the future, a thin relay that does <em>not</em> store your personal shipment history).
+    <p>For most couriers, lookups go straight from your phone to the courier or the service that runs its tracking.
       Notes, favorites, and full timelines do not leave your device by default.</p>
+    <p>DTDC works differently. If your version of the app can look up DTDC shipments itself, the lookup goes through
+      a small relay server run for Pracely. The relay passes your tracking number to DTDC and returns the status.
+      It does <em>not</em> store your shipment history. Otherwise, DTDC tracking opens on DTDC's website.</p>
+    <p>For some couriers, such as India Post, tracking is only available on the courier's website.
+      When you open a courier's website from Pracely, the link may include your tracking number,
+      and that website's own privacy policy applies.</p>
     <p>When the app shows a shipment's journey map, it downloads map images and data from
       <a href="https://openfreemap.org/">OpenFreeMap</a>, a third-party map service.
       OpenFreeMap receives your IP address, standard network metadata, and which map areas are being loaded,
