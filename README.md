@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://santhoshse7en.github.io/pracely-pages/"><img src="assets/pracely_og_image.png" width="600" alt="Pracely logo" /></a>
+<a href="https://santhoshse7en.github.io/pracely-pages/"><img src="assets/pracely_og_image.png" width="600" alt="Pracely. Track simply. Stay private." /></a>
 
 # Pracely Pages
 
